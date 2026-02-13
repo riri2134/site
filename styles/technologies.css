@@ -1,0 +1,249 @@
+/* Стилі для сторінки технологій */
+
+.tech-intro {
+    margin-bottom: 80px;
+}
+
+.intro-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.intro-text h2 {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.intro-text h2::after {
+    left: 0;
+    transform: none;
+}
+
+.intro-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+.tech-categories {
+    margin-bottom: 80px;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.category-card {
+    background-color: white;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.category-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.category-icon {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.category-card h3 {
+    color: var(--dark-color);
+    margin-bottom: 15px;
+}
+
+.tech-list {
+    list-style-type: none;
+    margin-top: 15px;
+    padding-left: 0;
+}
+
+.tech-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    position: relative;
+    padding-left: 25px;
+}
+
+.tech-list li:before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+.detailed-tech {
+    margin-bottom: 80px;
+}
+
+.tech-detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: start;
+    margin-bottom: 60px;
+}
+
+.tech-detail.reverse {
+    direction: rtl;
+}
+
+.tech-detail.reverse .tech-description {
+    direction: ltr;
+}
+
+.tech-detail.reverse .tech-image {
+    direction: ltr;
+}
+
+.tech-description h3 {
+    color: var(--dark-color);
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.tech-application {
+    background-color: var(--light-color);
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+
+.tech-application h4 {
+    color: var(--dark-color);
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.tech-application ul {
+    padding-left: 20px;
+}
+
+.tech-application li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.tech-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+.image-caption {
+    font-style: italic;
+    color: var(--text-light);
+    text-align: center;
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+.comparison-section {
+    margin-bottom: 80px;
+}
+
+.comparison-table {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: var(--shadow);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+thead {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+th, td {
+    padding: 20px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    font-weight: 600;
+}
+
+tbody tr {
+    transition: var(--transition);
+}
+
+tbody tr:hover {
+    background-color: var(--light-color);
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:nth-child(even):hover {
+    background-color: var(--light-color);
+}
+
+/* Адаптивність */
+@media (max-width: 992px) {
+    .intro-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .intro-text h2 {
+        text-align: center;
+    }
+    
+    .intro-text h2::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .tech-detail {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .tech-detail.reverse {
+        direction: ltr;
+    }
+}
+
+@media (max-width: 768px) {
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    th, td {
+        padding: 15px 10px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .category-card {
+        padding: 20px;
+    }
+    
+    .tech-application {
+        padding: 20px;
+    }
+    
+    .tech-description h3 {
+        font-size: 1.5rem;
+    }
+}

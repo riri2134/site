@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новини про ШІ | AI Tech</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/news.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-brain"></i> AI Tech</h1>
+                <p>Технології майбутнього</p>
+            </div>
+            
+            <nav>
+                <button class="menu-toggle" aria-label="Відкрити меню">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Головна</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> Про ШІ</a></li>
+                    <li><a href="technologies.html"><i class="fas fa-microchip"></i> Технології</a></li>
+                    <li><a href="gallery.html"><i class="fas fa-images"></i> Галерея</a></li>
+                    <li><a href="news.html" class="active"><i class="fas fa-newspaper"></i> Новини</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <h1>Новини про штучний інтелект</h1>
+            <p class="page-subtitle">Останні події, дослідження та тенденції у світі штучного інтелекту</p>
+        </section>
+        
+        <section class="news-filters">
+            <div class="filter-options">
+                <button class="filter-option active" data-filter="all">Всі новини</button>
+                <button class="filter-option" data-filter="research">Дослідження</button>
+                <button class="filter-option" data-filter="business">Бізнес</button>
+                <button class="filter-option" data-filter="ethics">Етика</button>
+                <button class="filter-option" data-filter="applications">Застосування</button>
+            </div>
+            
+            <div class="search-box">
+                <input type="text" id="newsSearch" placeholder="Пошук новин...">
+                <button id="searchButton"><i class="fas fa-search"></i></button>
+            </div>
+        </section>
+        
+        <section class="news-container">
+            <div class="news-list" id="newsList">
+                <!-- Новини будуть додані через JavaScript -->
+            </div>
+            
+            <aside class="news-sidebar">
+                <div class="sidebar-section">
+                    <h3>Популярні теми</h3>
+                    <div class="topic-tags">
+                        <span class="topic-tag">Машинне навчання</span>
+                        <span class="topic-tag">Глибоке навчання</span>
+                        <span class="topic-tag">Етика ШІ</span>
+                        <span class="topic-tag">Автономні системи</span>
+                        <span class="topic-tag">NLP</span>
+                        <span class="topic-tag">Комп'ютерний зір</span>
+                        <span class="topic-tag">Квантовий ШІ</span>
+                        <span class="topic-tag">Медичний ШІ</span>
+                    </div>
+                </div>
+                
+                <div class="sidebar-section">
+                    <h3>Архів новин</h3>
+                    <div class="archive-list">
+                        <a href="#" class="archive-link">
+                            <span class="archive-month">Червень 2025</span>
+                            <span class="archive-count">12 статей</span>
+                        </a>
+                        <a href="#" class="archive-link">
+                            <span class="archive-month">Травень 2025</span>
+                            <span class="archive-count">18 статей</span>
+                        </a>
+                        <a href="#" class="archive-link">
+                            <span class="archive-month">Квітень 2025</span>
+                            <span class="archive-count">15 статей</span>
+                        </a>
+                        <a href="#" class="archive-link">
+                            <span class="archive-month">Березень 2025</span>
+                            <span class="archive-count">22 статті</span>
+                        </a>
+                        <a href="#" class="archive-link">
+                            <span class="archive-month">Лютий 2025</span>
+                            <span class="archive-count">14 статей</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="sidebar-section">
+                    <h3>Підписка на новини</h3>
+                    <p>Отримуйте останні новини про ШІ прямо на вашу електронну пошту.</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit" class="btn">Підписатися</button>
+                    </form>
+                </div>
+            </aside>
+        </section>
+        
+        <!-- Відеоновини (локальні файли) -->
+        <section class="video-news">
+            <h2>Відеоновини про ШІ</h2>
+            <div class="video-grid">
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <video 
+                            src="video/news1.mp4" 
+                            controls
+                            preload="metadata"
+                            style="width: 100%; height: auto; border-radius: 8px; box-shadow: var(--shadow);">
+                            Ваш браузер не підтримує відео.
+                        </video>
+                    </div>
+                    <h3>Останні досягнення у галузі штучного інтелекту</h3>
+                    <p>Огляд найважливіших відкриттів та інновацій у ШІ за останній рік.</p>
+                </div>
+                
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <video 
+                            src="video/news2.mp4" 
+                            controls
+                            preload="metadata"
+                            style="width: 100%; height: auto; border-radius: 8px; box-shadow: var(--shadow);">
+                            Ваш браузер не підтримує відео.
+                        </video>
+                    </div>
+                    <h3>Майбутнє штучного інтелекту: прогнози експертів</h3>
+                    <p>Експерти обговорюють, як ШІ змінить наш світ у найближчі 10 років.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Про сайт</h3>
+                    <p>Інформаційний вебсайт, присвячений технологіям штучного інтелекту. Тут ви знайдете останні новини, дослідження та тенденції у галузі ШІ.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Навігація</h3>
+                    <ul>
+                        <li><a href="index.html">Головна</a></li>
+                        <li><a href="about.html">Про ШІ</a></li>
+                        <li><a href="technologies.html">Технології</a></li>
+                        <li><a href="gallery.html">Галерея</a></li>
+                        <li><a href="news.html">Новини</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Контакти</h3>
+                    <p><i class="fas fa-envelope"></i> info@ai-tech.ua</p>
+                    <p><i class="fas fa-phone"></i> +380 44 123 4567</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 Курсова робота. Тема: "Розробка інформаційного вебсайту, присвяченого технологіям штучного інтелекту". Всі права захищено.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/news.js"></script>
+</body>
+</html>
